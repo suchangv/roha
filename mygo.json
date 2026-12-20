@@ -1,0 +1,9 @@
+{
+  "name": "roha",
+  "identifier": "com.suchangv.roha",
+  "version": "1.0.0",
+  "icon": "resources/icon.png",
+  "out": "build",
+  "ios": { "minimumSystemVersion": "17.0" },
+  "android": { "minSdk": 26 }
+}

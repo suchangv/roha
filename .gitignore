@@ -1,0 +1,8 @@
+build/
+covers/
+.agents/
+preview_*.png
+*.exe
+*.log
+data.json
+.DS_Store
